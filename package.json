@@ -1,0 +1,18 @@
+{
+  "name": "azzurro-hotel-manager",
+  "version": "1.0.0",
+  "description": "Automated hotel operations manager for the Azzurro Hotels API simulation",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "manual": "node --env-file=.env src/manual.js"
+  },
+  "keywords": [
+    "hotel",
+    "automation",
+    "nodejs",
+    "rest-api"
+  ],
+  "license": "MIT"
+}
